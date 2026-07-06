@@ -733,7 +733,7 @@ Please send me the specifications and a quote.`;
                   </div>
                   <div className="flex items-center space-x-2">
                     <Mail size={12} className="text-brand-red-500" />
-                    <span className="text-slate-200">anowarhossainahp38@gmail.com</span>
+                    <span className="text-slate-200">munimm247@gmail.com</span>
                   </div>
                   <div className="flex items-center space-x-2">
                     <MessageSquare size={12} className="text-brand-red-500" />
@@ -771,7 +771,7 @@ Please send me the specifications and a quote.`;
                   </div>
                   <div className="flex items-center space-x-2">
                     <Mail size={12} className="text-brand-red-500" />
-                    <span className="text-slate-200">anowarhossainahp38@gmail.com</span>
+                    <span className="text-slate-200">munimm247@gmail.com</span>
                   </div>
                   <div className="flex items-center space-x-2">
                     <MessageSquare size={12} className="text-brand-red-500" />
@@ -836,7 +836,7 @@ Please send me the specifications and a quote.`;
 
                 {/* Email */}
                 <a 
-                  href="mailto:anowarhossainahp38@gmail.com"
+                  href="mailto:munimm247@gmail.com"
                   className="flex items-center space-x-4 p-4 glass-panel rounded-xl border border-brand-border/60 hover:border-brand-red-600/40 transition-colors duration-200 block"
                 >
                   <div className="p-3 rounded-lg bg-blue-600/10 text-blue-500">
@@ -844,7 +844,7 @@ Please send me the specifications and a quote.`;
                   </div>
                   <div className="flex-1">
                     <h4 className="text-2xs font-semibold text-slate-400 uppercase tracking-wider">Primary Email Address</h4>
-                    <p className="text-sm font-bold text-white">anowarhossainahp38@gmail.com</p>
+                    <p className="text-sm font-bold text-white">munimm247@gmail.com</p>
                   </div>
                   <ChevronRight size={18} className="text-slate-400" />
                 </a>
@@ -1072,7 +1072,7 @@ Please send me the specifications and a quote.`;
               If the redirect did not open, you can message our hotlines directly: <br />
               <strong>WhatsApp:</strong> +8801941646278 <br />
               <strong>WeChat:</strong> hasibul_munim <br />
-              <strong>Email:</strong> anowarhossainahp38@gmail.com
+              <strong>Email:</strong> munimm247@gmail.com
             </p>
 
             <button 
